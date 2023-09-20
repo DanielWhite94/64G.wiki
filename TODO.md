@@ -14,6 +14,8 @@
 	also manpage for fclose mentions fsync
 
 # Map Editor #
+* allow selecting tiles/rectangles/regions etc to perform operations on
+* add brush style tools to adjust height/moisture/other and/or to set textures etc
 * MainWindow::mapNew needs to check if already exists, and needs to clear etc
 * MainWindow::mapSaveAs needs finishing
 * MainWindow::mapClose unsaved changes case needs finishing
