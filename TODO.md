@@ -1,7 +1,7 @@
 [Home](https://bitbucket.org/danielwhite94/rpg64/wiki/Home)
 
 # General #
-* make Map stuff into a lib that can be used from all sub-projects
+* make Engine into a lib that can be used from all sub-projects
 * use marching squares in map generation and graphics to blend between e.g. water and land (see [here](https://www.reddit.com/r/gamedev/comments/261na5/2d_tiles_creating_smooth_transitions_between_tile/) or wikipedia)
 * if movement fails for player or constant velocity object, would look better if moved up to the object rather than not moving at all
 * fix various gen algos which essentially round x/y/w/h values given to nearest region due to simply not checking
